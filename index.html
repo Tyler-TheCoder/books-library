@@ -10,39 +10,103 @@
 
 <body>
     <div id="root">
+
+        <!-- =============================== Header ====================================== -->
         <div id="header">
 
             <form class="search-section">
-            <input type="search" placeholder="is available ?" class="search-bar">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="search-icon"><title>feature-search-outline</title><path d="M15.5,2C13,2 11,4 11,6.5C11,9 13,11 15.5,11C16.4,11 17.2,10.7 17.9,10.3L21,13.4L22.4,12L19.3,8.9C19.7,8.2 20,7.4 20,6.5C20,4 18,2 15.5,2M4,4A2,2 0 0,0 2,6V20A2,2 0 0,0 4,22H18A2,2 0 0,0 20,20V15L18,13V20H4V6H9.03C9.09,5.3 9.26,4.65 9.5,4H4M15.5,4C16.9,4 18,5.1 18,6.5C18,7.9 16.9,9 15.5,9C14.1,9 13,7.9 13,6.5C13,5.1 14.1,4 15.5,4Z" /></svg>
+                <input type="search" placeholder="is available ?" class="search-bar">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="search-icon" fill="currentColor">
+                    <title>search book</title>
+                    <path
+                        d="M15.5,2C13,2 11,4 11,6.5C11,9 13,11 15.5,11C16.4,11 17.2,10.7 17.9,10.3L21,13.4L22.4,12L19.3,8.9C19.7,8.2 20,7.4 20,6.5C20,4 18,2 15.5,2M4,4A2,2 0 0,0 2,6V20A2,2 0 0,0 4,22H18A2,2 0 0,0 20,20V15L18,13V20H4V6H9.03C9.09,5.3 9.26,4.65 9.5,4H4M15.5,4C16.9,4 18,5.1 18,6.5C18,7.9 16.9,9 15.5,9C14.1,9 13,7.9 13,6.5C13,5.1 14.1,4 15.5,4Z" />
+                </svg>
             </form>
 
             <div class="account-section">
                 <div class="account-card" title="account">
-                    <img src="" alt="account-image" id="account-image">
-                    <p>User name</p>
+                    <img src="./images/space-man.jpeg" alt="account-image" id="account-image">
+                    <p>Tyler-TheCoder</p>
                 </div>
             </div>
         </div>
+
+        <!-- ====================================== Library ========================================== -->
         <div id="library">
+            <dialog id="dialog">
+
+                <button id="cancel" value="cancel">
+                    <svg xmlns="http://www.w3.org/2000/svg" id="close-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <title>close</title>
+                        <path
+                            d="M13.46,12L19,17.54V19H17.54L12,13.46L6.46,19H5V17.54L10.54,12L5,6.46V5H6.46L12,10.54L17.54,5H19V6.46L13.46,12Z" />
+                    </svg>
+                </button>
+
+                <H2>Define a Book</H2>
+                <form method="dialog" id="form">
+                    <div class="right-left">
+                        <label for="author"><strong>Author</strong></label>
+                        <input type="text" id="author" name="author" minlength="1" maxlength="25">
+                    </div>
+                    <div class="right-left">
+                        <label for="title"><strong>Title</strong></label>
+                        <input type="text" id="title" name="title" minlength="1" maxlength="25">
+                    </div>
+                    <div class="right-left">
+                        <label for="pages"><strong>number of pages</strong></label>
+                        <input type="number" id="pages" name="pages" min="1">
+                    </div>
+                    <button id="confirm" value="confirm" title="confirm"><strong>Confirm</strong></button>
+                </form>
+
+            </dialog>
+
             <div class="book-card">
-                <img src="" alt="book-image" class="book-image">
-                <p>author:example name</p>
-                <p>Title : example name</p>
-                <p>pages : number</p>
+                <button class="delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" id="close-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <title>close</title>
+                        <path
+                            d="M13.46,12L19,17.54V19H17.54L12,13.46L6.46,19H5V17.54L10.54,12L5,6.46V5H6.46L12,10.54L17.54,5H19V6.46L13.46,12Z" />
+                    </svg>
+                </button>
+
+                <img src="./images/crime-punishment.jpeg" alt="book-picture" class="book-picture" >
+                <div class="book-description">
+
+                    <div class="right">
+                        <p><strong>Author :</strong> </p>
+                    </div>
+                    <div class="left">
+                        <p> &nbsp;Fyodor Dostoevsky</p>
+                    </div>
+
+                    <div class="right">
+                        <p><strong>Title :</strong> </p>
+                    </div>
+                    <div class="left">
+                        <p>&nbsp;Crime and Punishment</p>
+                    </div>
+
+
+                    <div class="right">
+                        <p><strong>Pages :</strong> </p>
+                    </div>
+                    <div class="left">
+                        <p>&nbsp;356</p>
+                    </div>
+                </div>
             </div>
-             <div class="book-card">
-                <img src="" alt="book-image" class="book-image">
-                <p>author:example name</p>
-                <p>Title : example name</p>
-                <p>pages : number  </p>
-            </div>
-            
+
             <button id="add-book" title="add book">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="plus-book"><title>book-plus</title><path d="M13 19C13 20.1 13.3 21.12 13.81 22H6C4.89 22 4 21.11 4 20V4C4 2.9 4.89 2 6 2H7V9L9.5 7.5L12 9V2H18C19.1 2 20 2.89 20 4V13.09C19.67 13.04 19.34 13 19 13C15.69 13 13 15.69 13 19M20 18V15H18V18H15V20H18V23H20V20H23V18H20Z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="plus-book">
+                    <title>book-plus</title>
+                    <path
+                        d="M13 19C13 20.1 13.3 21.12 13.81 22H6C4.89 22 4 21.11 4 20V4C4 2.9 4.89 2 6 2H7V9L9.5 7.5L12 9V2H18C19.1 2 20 2.89 20 4V13.09C19.67 13.04 19.34 13 19 13C15.69 13 13 15.69 13 19M20 18V15H18V18H15V20H18V23H20V20H23V18H20Z" />
+                </svg>
             </button>
         </div>
-        
+
 
     </div>
     <script src="script.js"></script>
