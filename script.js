@@ -26,6 +26,7 @@ const cancelBtn = document.getElementById("cancel");
 const authorFrm = document.getElementById("author");
 const titleFrm = document.getElementById("title");
 const pagesFrm = document.getElementById("pages");
+const linkFrm = document.getElementById("link");
 
 
 
@@ -50,11 +51,13 @@ dialog.addEventListener("close", () => {
   const author = authorFrm.value;
   const title = titleFrm.value;
   const pages = pagesFrm.value;
+  const link = linkFrm.value;
 
   if (author !== "" && title !== "" && pages !== "") {
     const card = document.createElement("div");
     card.classList.add("book-card");
     card.innerHTML = `
+    <a href="${link}" target="_blank">
    <button class="delete">
                     <svg xmlns="http://www.w3.org/2000/svg" id="close-icon" viewBox="0 0 24 24" fill="currentColor">
                         <title>close</title>

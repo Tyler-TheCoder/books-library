@@ -24,11 +24,14 @@
             </form>
 
             <div class="account-section">
-                <div class="account-card" title="account">
-                    <img src="./images/space-man.jpeg" alt="account-image" id="account-image">
-                    <p>Tyler-TheCoder</p>
-                </div>
+                <a href="https://github.com/Tyler-TheCoder" target="_blank">
+                    <div class="account-card" title="account">
+                        <img src="./images/space-man.jpeg" alt="account-image" id="account-image">
+                        <p>Tyler-TheCoder</p>
+                    </div>
+                </a>
             </div>
+
         </div>
 
         <!-- ====================================== Library ========================================== -->
@@ -57,47 +60,51 @@
                         <label for="pages"><strong>number of pages</strong></label>
                         <input type="number" id="pages" name="pages" min="1">
                     </div>
+                    <div class="right-left">
+                        <label for="link"><strong>link of the book</strong></label>
+                        <input type="url" id="link" name="link">
+                    </div>
                     <button id="confirm" value="confirm" title="confirm"><strong>Confirm</strong></button>
                 </form>
 
             </dialog>
+            <a href="https://en.wikipedia.org/wiki/Crime_and_Punishment" target="_blank">
+                <div class="book-card">
+                    <button class="delete">
+                        <svg xmlns="http://www.w3.org/2000/svg" id="close-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <title>close</title>
+                            <path
+                                d="M13.46,12L19,17.54V19H17.54L12,13.46L6.46,19H5V17.54L10.54,12L5,6.46V5H6.46L12,10.54L17.54,5H19V6.46L13.46,12Z" />
+                        </svg>
+                    </button>
 
-            <div class="book-card">
-                <button class="delete">
-                    <svg xmlns="http://www.w3.org/2000/svg" id="close-icon" viewBox="0 0 24 24" fill="currentColor">
-                        <title>close</title>
-                        <path
-                            d="M13.46,12L19,17.54V19H17.54L12,13.46L6.46,19H5V17.54L10.54,12L5,6.46V5H6.46L12,10.54L17.54,5H19V6.46L13.46,12Z" />
-                    </svg>
-                </button>
+                    <img src="./images/crime-punishment.jpeg" alt="book-picture" class="book-picture">
+                    <div class="book-description">
 
-                <img src="./images/crime-punishment.jpeg" alt="book-picture" class="book-picture" >
-                <div class="book-description">
+                        <div class="right">
+                            <p><strong>Author :</strong> </p>
+                        </div>
+                        <div class="left">
+                            <p> &nbsp;Fyodor Dostoevsky</p>
+                        </div>
 
-                    <div class="right">
-                        <p><strong>Author :</strong> </p>
-                    </div>
-                    <div class="left">
-                        <p> &nbsp;Fyodor Dostoevsky</p>
-                    </div>
-
-                    <div class="right">
-                        <p><strong>Title :</strong> </p>
-                    </div>
-                    <div class="left">
-                        <p>&nbsp;Crime and Punishment</p>
-                    </div>
+                        <div class="right">
+                            <p><strong>Title :</strong> </p>
+                        </div>
+                        <div class="left">
+                            <p>&nbsp;Crime and Punishment</p>
+                        </div>
 
 
-                    <div class="right">
-                        <p><strong>Pages :</strong> </p>
-                    </div>
-                    <div class="left">
-                        <p>&nbsp;356</p>
+                        <div class="right">
+                            <p><strong>Pages :</strong> </p>
+                        </div>
+                        <div class="left">
+                            <p>&nbsp;356</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-
+            </a>
             <button id="add-book" title="add book">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="plus-book">
                     <title>book-plus</title>

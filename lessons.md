@@ -1,5 +1,5 @@
 # Commands and functions
----
+
 ## JS
 `dialog` open a pop op window 
 `dialog.showModal()` Modal (blocks background)
@@ -20,7 +20,6 @@
 
 
 # Ideas
----
 - when the user click outside the dialog it get closed
 ```js
 dialog.addEventListener('click', (e) => {
@@ -41,4 +40,13 @@ library.addEventListener('click', (e) => {
     e.target.closest('.book-card').remove();
   }
 });
+```
+
+- to make a container wrapped in a link we use 
+```CSS
+a {
+  text-decoration: none; /* Remove underline */
+  color: inherit; /* Keep original text color */
+  display: block; /* Makes the entire area clickable */
+}
 ```
