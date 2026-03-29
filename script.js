@@ -46,6 +46,7 @@ cancelBtn.addEventListener("click", () => {
   dialog.close("cancel");
 });
 
+
 dialog.addEventListener("close", () => {
   // get infos from user
   const author = authorFrm.value;
